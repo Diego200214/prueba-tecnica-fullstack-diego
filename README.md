@@ -1,1 +1,19 @@
 # prueba-tecnica-fullstack-diego
+## Referencias consultadas
+
+SECCIÓN 1: EJERCICIOS LÓGICO - MATEMÁTICO
+EJERCICIO 1:
+Para desarrollar el ejercicio 1 se consultó la documentación de JavaScript:
+
+- [MDN – String.prototype.split()](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/String/split)
+- [MDN – Array.prototype.map()](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
+- [MDN – Array.prototype.reverse()](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Array/reverse)
+- [MDN – Array.prototype.join()](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Array/join)
+
+# Declaración de uso de Inteligencia Artificial
+
+Durante el desarrollo de la prueba técnica se utilizó ChatGPT (OpenAI) como herramienta de apoyo para aclarar conceptos de JavaScript, comprender el funcionamiento de los métodos `split()` y `map()`, y recibir orientación para revisar la lógica de la solución.
+
+La documentación técnica de los métodos utilizados también fue consultada mediante MDN Web Docs.
+
+El desarrollo, comprensión y validación de la solución fueron realizados por el autor.
