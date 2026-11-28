@@ -83,3 +83,52 @@ Las peticiones sin token válido reciben `401 Unauthorized`.
 - descripcion
 - completado
 - fechaCreacion
+
+# Aplicación de Lista de Tareas
+
+## Descripción
+
+Aplicación web desarrollada con Vue y Nuxt 3 que consume la API del Ejercicio 1. Permite crear, consultar, editar, actualizar el estado y eliminar tareas.
+
+## Tecnologías
+
+- Node.js
+- Vue 3
+- Nuxt 3
+- TypeScript
+- Pinia
+- Bootstrap 5
+- PostgreSQL (mediante la API del Ejercicio 1)
+
+## Instalación
+
+```bash
+npm install
+```
+
+## Ejecutar el proyecto
+
+```bash
+npx nuxt dev --port=3001
+```
+
+La aplicación estará disponible en:
+
+http://localhost:3001
+
+## Conexión con la API
+
+La aplicación consume la API del Ejercicio 1, disponible en:
+
+http://localhost:3000
+
+Las peticiones utilizan el encabezado de autenticación `x-token`.
+
+## Referencias consultadas – Frontend
+
+- [Nuxt 3 – Documentación oficial](https://nuxt.com/docs/3.x): estructura y configuración de la aplicación.
+- [Vue.js – Documentación oficial](https://vuejs.org/guide/introduction.html): componentes, directivas y reactividad.
+- [Pinia – Documentación oficial](https://pinia.vuejs.org/): administración del estado global.
+- [Bootstrap 5 – Documentación oficial](https://getbootstrap.com/docs/5.3/): estilos y componentes de interfaz.
+- [Bootstrap – Cards](https://getbootstrap.com/docs/5.3/components/card/): tarjetas para organizar las tareas.
+- [Bootstrap – Badges](https://getbootstrap.com/docs/5.3/components/badge/): etiquetas visuales para identificar el estado de las tareas.

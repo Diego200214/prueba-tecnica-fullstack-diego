@@ -69,6 +69,25 @@ async updateTask(id: number, completado: boolean) {
   }
 },
 
+async editTask(id: number, titulo: string, descripcion: string) {
+  try {
+    await $fetch(`http://localhost:3000/tasks/${id}`, {
+      method: 'PATCH',
+      headers: {
+        'x-token': 'mi-token-secreto'
+      },
+      body: {
+        titulo,
+        descripcion
+      }
+    })
+
+    await this.getTasks()
+  } catch (error) {
+    console.error('Error al editar la tarea:', error)
+  }
+},
+
 async deleteTask(id: number) {
   try {
     await $fetch(`http://localhost:3000/tasks/${id}`, {
