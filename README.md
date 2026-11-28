@@ -25,3 +25,61 @@ Durante el desarrollo de la prueba técnica se utilizó ChatGPT (OpenAI) como he
 La documentación técnica de los métodos utilizados también fue consultada mediante MDN Web Docs.
 
 El desarrollo, comprensión y validación de las soluciones fueron realizados por el autor.
+
+
+# API de Gestión de Tareas
+
+## Descripción
+API REST desarrollada con NestJS, TypeORM y PostgreSQL para administrar tareas.
+
+## Tecnologías
+- Node.js
+- NestJS
+- TypeScript
+- PostgreSQL
+- TypeORM
+
+## Instalación
+
+```bash
+npm install
+```
+
+## Configuración
+Configurar la conexión a PostgreSQL en `src/app.module.ts`.
+
+Crear una base de datos llamada `api_tareas`.
+
+## Ejecutar el proyecto
+
+```bash
+npm run start:dev
+```
+
+## Endpoints
+
+Todas las rutas requieren el encabezado `x-token`.
+
+| Método | Ruta | Descripción |
+|---|---|---|
+| POST | /tasks | Crear tarea |
+| GET | /tasks | Listar tareas |
+| GET | /tasks/:id | Consultar tarea |
+| PATCH | /tasks/:id | Actualizar tarea |
+| DELETE | /tasks/:id | Eliminar tarea |
+
+## Autenticación
+
+Agregar el encabezado:
+
+`x-token: mi-token-secreto`
+
+Las peticiones sin token válido reciben `401 Unauthorized`.
+
+## Campos de una tarea
+
+- id
+- titulo
+- descripcion
+- completado
+- fechaCreacion
